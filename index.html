@@ -1,130 +1,179 @@
 <!DOCTYPE html>
-<html lang="en">
+<html>
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Ludo Board (Table)</title>
-<style>
-  :root{
-    --green: #008000;
-    --yellow: #ffdd30;
-    --blue: #006bbd;
-    --red: #ff0000;
-  }
-  * { margin: 0; padding: 0; box-sizing: border-box; }
-
-  body {
-    min-height: 100vh;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    background: linear-gradient(135deg, #0070c8, #ff0000 55%, #ffc030);
-  }
-
-  table {
-    border-collapse: collapse;
-    table-layout: fixed;
-    width: 600px;            /* 15 columns x 40px */
-    background: #fff;
-  }
-  col { width: 40px; }
-
-  /* Raaste ke chhote cells */
-  td {
-    height: 40px;
-    border: 1px solid #000;
-    background: #fff;
-  }
-  td.g { background: var(--green); }
-  td.y { background: var(--yellow); }
-  td.b { background: var(--blue); }
-  td.r { background: var(--red); }
-
-  /* th: chaar ghar + beech ka hissa */
-  th {
-    border: none;
-    padding: 0;
-    vertical-align: middle;
-    text-align: center;
-  }
-  th.home-g { background: var(--green); }
-  th.home-y { background: var(--yellow); }
-  th.home-r { background: var(--red); }
-  th.home-b { background: var(--blue); }
-
-  th.center {
-    background: conic-gradient(
-      #ffff00 0deg,
-      #0000ff 90deg,
-      #ff0000 180deg,
-      #008000 270deg,
-      #ffff00 360deg
-    );
-  }
-
-  /* Ghar ke andar 4 goti */
-  .inner {
-    width: 140px;
-    height: 140px;
-    margin: auto;
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    place-items: center;
-    background: rgba(0, 0, 0, .15);
-  }
-  .inner span {
-    width: 50px;
-    height: 50px;
-    border-radius: 50%;
-    background: #fff;
-  }
-</style>
+    <title>Airbnb Header</title>
+    <link rel="stylesheet" href="./style.css">
 </head>
 <body>
 
-<table>
-  <colgroup><col span="15"></colgroup>
+<header>
 
-  <!-- ===== Upar wale 6 rows ===== -->
-  <tr>
-    <th class="home-g" rowspan="6" colspan="6"><div class="inner"><span></span><span></span><span></span><span></span></div></th>
-    <td></td><td></td><td></td>
-    <th class="home-y" rowspan="6" colspan="6"><div class="inner"><span></span><span></span><span></span><span></span></div></th>
-  </tr>
-  <tr><td></td><td class="y"></td><td class="y"></td></tr>
-  <tr><td class="g"></td><td class="y"></td><td></td></tr>
-  <tr><td></td><td class="y"></td><td></td></tr>
-  <tr><td></td><td class="y"></td><td></td></tr>
-  <tr><td></td><td class="y"></td><td></td></tr>
+    <div class="logo">
+        <h2>airbnb</h2>
+    </div>
 
-  <!-- ===== Beech ke 3 rows ===== -->
-  <tr>
-    <td></td><td class="g"></td><td></td><td></td><td></td><td></td>
-    <th class="center" rowspan="3" colspan="3"></th>
-    <td></td><td></td><td></td><td class="y"></td><td></td><td></td>
-  </tr>
-  <tr>
-    <td></td><td class="g"></td><td class="g"></td><td class="g"></td><td class="g"></td><td class="g"></td>
-    <td class="b"></td><td class="b"></td><td class="b"></td><td class="b"></td><td class="b"></td><td></td>
-  </tr>
-  <tr>
-    <td></td><td></td><td class="r"></td><td></td><td></td><td></td>
-    <td></td><td></td><td></td><td></td><td class="b"></td><td></td>
-  </tr>
+    <nav>
+        <a href="#">All</a>
+        <a href="#">Homes</a>
+        <a href="#">Hotels</a>
+        <a href="#">Experiences</a>
+        <a href="#">Services</a>
+    </nav>
 
-  <!-- ===== Neechay wale 6 rows ===== -->
-  <tr>
-    <th class="home-r" rowspan="6" colspan="6"><div class="inner"><span></span><span></span><span></span><span></span></div></th>
-    <td></td><td class="r"></td><td></td>
-    <th class="home-b" rowspan="6" colspan="6"><div class="inner"><span></span><span></span><span></span><span></span></div></th>
-  </tr>
-  <tr><td></td><td class="r"></td><td></td></tr>
-  <tr><td></td><td class="r"></td><td></td></tr>
-  <tr><td></td><td class="r"></td><td></td></tr>
-  <tr><td></td><td class="r"></td><td class="b"></td></tr>
-  <tr><td></td><td class="r"></td><td></td></tr>
+    <div class="profile">
+        Become a host
+    </div>
 
-</table>
+</header>
+
+<div class="search">
+
+    <div>
+        <h4>Where</h4>
+        <p>Search destinations</p>
+    </div>
+
+    <div>
+        <h4>When</h4>
+        <p>Add dates</p>
+    </div>
+
+    <div>
+        <h4>Who</h4>
+        <p>Add guests</p>
+    </div>
+
+    <button>Search</button>
+
+</div>
+    
+<!-- 
+product card -->
+<!-- <div class="pro">
+    <div class="hafeez">
+        <img src="im,g/BROUCHER-03.jpg">
+        </div>
+        
+</div> -->
+<br><br>
+<br><br><br><br><br><br>
+<br><br><br><br>
+<br><br>
+<hr>
+<footer>
+
+    <h2>Inspiration for future getaways</h2>
+
+    <nav>
+        <a href="#">Popular</a>
+        <a href="#">Arts & culture</a>
+        <a href="#">Beach</a>
+        <a href="#">Mountains</a>
+        <a href="#">Outdoors</a>
+        <a href="#">Things to do</a>
+        <a href="#">Travel tips & inspiration</a>
+        <a href="#">Airbnb-friendly apartments</a>
+    </nav>
+
+    <div class="places">
+
+        <div>
+            <p>Charlotte</p>
+            <span>Condo rentals</span>
+            <p>Richmond</p>
+            <span>Monthly Rentals</span>
+            <p>Branson</p>
+            <span>Vacation rentals</span>
+        </div>
+
+        <div>
+            <p>Dallas</p>
+            <span>Cottage rentals</span>
+            <p>London</p>
+            <span>Monthly Rentals</span>
+            <p>St. Petersburg</p>
+            <span>Apartment rentals</span>
+        </div>
+
+        <div>
+            <p>Athens</p>
+            <span>Monthly Rentals</span>
+            <p>Oahu</p>
+            <span>Vacation rentals</span>
+            <p>Kyoto</p>
+            <span>Villa rentals</span>
+        </div>
+
+        <div>
+            <p>Santo Domingo</p>
+            <span>House rentals</span>
+            <p>Galveston</p>
+            <span>House rentals</span>
+            <p>Charleston</p>
+            <span>Villa rentals</span>
+        </div>
+
+        <div>
+            <p>Gulf Shores</p>
+            <span>Monthly Rentals</span>
+            <p>Osaka</p>
+            <span>House rentals</span>
+            <p>Clearwater</p>
+            <span>Cottage rentals</span>
+        </div>
+
+        <div>
+            <p>Milan</p>
+            <span>Vacation rentals</span>
+            <p>Sarasota</p>
+            <span>Cabin rentals</span>
+            <p>Show more</p>
+        </div>
+
+    </div>
+
+    <div class="bottom">
+
+        <div>
+            <h3>Support</h3>
+            <p>Help Center</p>
+            <p>Get help with a safety issue</p>
+            <p>AirCover</p>
+            <p>Travel insurance</p>
+            <p>Anti-discrimination</p>
+            <p>Disability support</p>
+            <p>Cancellation options</p>
+            <p>Report neighborhood concern</p>
+        </div>
+
+        <div>
+            <h3>Hosting</h3>
+            <p>Airbnb your home</p>
+            <p>Airbnb your hotel</p>
+            <p>Airbnb your experience</p>
+            <p>Airbnb your service</p>
+            <p>AirCover for Hosts</p>
+            <p>Earnings Protection</p>
+            <p>Hosting resources</p>
+            <p>Community Center</p>
+            <p>Hosting responsibly</p>
+        </div>
+
+        <div>
+            <h3>Airbnb</h3>
+            <p>2026 Summer Release</p>
+            <p>Newsroom</p>
+            <p>Careers</p>
+            <p>Investors</p>
+            <p>Gift cards</p>
+            <p>Refer a friend to try experiences</p>
+            <p>Refer a friend to try services</p>
+            <p>Airbnb.org emergency stays</p>
+        </div>
+
+    </div>
+
+</footer>
 
 </body>
 </html>
